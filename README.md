@@ -86,6 +86,13 @@ My phone has a hardware fault. Android bootlooped about 27 s after boot with `Fa
 - The configurable script here was tested only on a simulated disk with a fake bootctl (dry run, arming, already armed, wrong boot_b hash, kill switch). An earlier version of the same logic, with my values hardcoded, ran on my phone. This version was not re-run on the phone.
 - What works in iOS on my phone: iOS 16.5 boots to the home screen with touch. Wi-Fi and Bluetooth do not work in iOS (my Wi-Fi chip is dead anyway).
 
+## Known issues
+
+- Rendering glitch in iOS: white squares appear in Settings when opening the storage screen. This comes from the spacewar kernel port by xyz-sundram (https://github.com/xyz-sundram/hackios-xnu-kernel), not from this module or the dual boot setup.
+- Wi-Fi and Bluetooth do not work in iOS. On my phone the Wi-Fi chip is also dead, so I could not test it either way.
+- On my phone, returning from the menu to Android looped when USB was plugged into a PC. It stopped with the cable unplugged. The cable is not proven to be the cause.
+- Tested on one phone only, so other issues on other units are possible.
+
 ## Credits
 
 - HakiOS: https://github.com/oosexgang/hakios-xnu-kernel and its contributors.
