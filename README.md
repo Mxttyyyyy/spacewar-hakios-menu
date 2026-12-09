@@ -1,5 +1,17 @@
 # Android + iOS (HakiOS) dual boot on a Nothing Phone (1) with a U-Boot menu
 
+```
+/*
+ * Your warranty is now void.
+ *
+ * I'm not responsible for bricked devices, dead SD cards,
+ * thermonuclear war, or you getting fired because the alarm app failed. Please
+ * do some research if you have any concerns about features included in this ROM
+ * before flashing it! YOU are choosing to make these modifications, and if
+ * you point the finger at me for messing up your device, I will laugh at you.
+ */
+```
+
 This repo holds the small piece that makes the dual boot work for me: an APatch module that arms the U-Boot menu after every Android boot, with checks before it writes anything. It is NOT a full install guide for HakiOS. For the iOS side, follow the HakiOS fork guide for spacewar: https://github.com/xyz-sundram/hackios-xnu-kernel (HakiOS: https://github.com/oosexgang/hakios-xnu-kernel).
 
 Tested on exactly one phone: Nothing Phone (1) (spacewar), bootloader unlocked, APatch 11289. Nothing here is proven on other devices or versions.
