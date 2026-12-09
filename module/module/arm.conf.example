@@ -1,0 +1,8 @@
+# Copy to /data/local/tmp/arm.conf and fill in YOUR values.
+# B_SHA256: sha256 of the first B_BYTES bytes of boot_b, taken when you know boot_b is the good menu image.
+#   (boot_b is bigger than the image: the tail may hold leftovers, so hash only the part that matters.)
+# B_BYTES: how many bytes to hash.
+# BOOTCTL_SHA256: optional, sha256 of your bootctl binary.
+B_SHA256=
+B_BYTES=
+BOOTCTL_SHA256=
