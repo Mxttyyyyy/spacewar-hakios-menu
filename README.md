@@ -96,7 +96,7 @@ My phone has a hardware fault. Android bootlooped about 27 s after boot with `Fa
 ## Credits
 
 - HakiOS: https://github.com/oosexgang/hakios-xnu-kernel and its contributors.
-- Spacewar fork and bring-up guide: xyz-sundram, https://github.com/xyz-sundram/hackios-xnu-kernel
+- **Huge credits to xyz-sundram (u/Sundramm on Reddit: https://www.reddit.com/user/Sundramm/)** for the spacewar kernel port and bring-up guide that made iOS boot on this phone: https://github.com/xyz-sundram/hackios-xnu-kernel
 - bootctl: Magisk files by topjohnwu.
 
 ## License
