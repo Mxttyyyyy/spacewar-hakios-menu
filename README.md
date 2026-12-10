@@ -101,4 +101,4 @@ My phone has a hardware fault. Android bootlooped about 27 s after boot with `Fa
 
 ## License
 
-Script and README: choose a license (MIT suggested).
+MIT, see [LICENSE](LICENSE). It covers only the script, config and README in this repo. HakiOS, the spacewar port and Magisk's bootctl keep their own licenses.
